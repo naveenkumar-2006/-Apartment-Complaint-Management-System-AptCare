@@ -52,10 +52,16 @@ SQLite (Development) / PostgreSQL or MySQL (Production ready)
 
 Clone the repository Bash git clone https://github.com/yourusername/AptCare.git cd AptCare
 Set up a Virtual Environment Bash python -m venv env
+
 On Windows:
+
+
 env\Scripts\activate
 
+
 On macOS/Linux:
+
+
 source env/bin/activate 3. Install Dependencies Bash pip install -r requirements.txt 4. Database Migrations Bash python manage.py makemigrations python manage.py migrate 5. Create a Superuser (Admin Account) Bash python manage.py createsuperuser 6. Run the Development Server Bash python manage.py runserver Navigate to http://127.0.0.1:8000/ in your browser.
 
 📂 Project Structure (Frontend Focus) UserDashboard.html: Resident portal featuring live ticket status, notification bell, and the SOS trigger.
